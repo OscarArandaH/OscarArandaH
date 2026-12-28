@@ -1,10 +1,12 @@
 ![Banner de Oscar Aranda](profile-banner.svg)
 
-# ¡Hola, soy Oscar! 👋
+<h1 align="center">Oscar Aranda</h1>
+
+<p align="center"><strong>Desarrollo web · Sistemas universitarios · Integración de servicios</strong></p>
 
 Desarrollo aplicaciones web y servicios para procesos académicos y administrativos. En la Universidad de Santiago de Chile he colaborado en proyectos de gestión académica, admisión y beneficios, trabajando en interfaces, APIs, integración de datos y documentación.
 
-## 🏛️ SAI · Gestión académica
+## ✦ Proyecto destacado · SAI
 
 He contribuido mediante pull requests a SAI Gestión, al portal y a los servicios de autenticación. Mi trabajo abarca el frontend y el backend de la plataforma.
 
@@ -12,7 +14,20 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 
 [Gestión frontend](https://github.com/DEIUsach/SAI-gestion-frontend) · [Gestión backend](https://github.com/DEIUsach/SAI-gestion-backend) · [Portal](https://github.com/DEIUsach/SAI-index-frontend) · [Autenticación](https://github.com/DEIUsach/SAI-auth-backend)
 
-## 🎓 Proyectos universitarios
+## ✦ Proyectos universitarios
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>🎓 Admisión y beneficios</strong><br>GDA, FI Postulación y Becas y Beneficios.</td>
+<td width="50%" valign="top"><strong>📊 Gestión y reportería</strong><br>SGR, SGP, SGE, UDAE y CFI.</td>
+</tr>
+<tr>
+<td valign="top"><strong>🔑 Identidad y servicios</strong><br>PIPOL / CLAVE y recuperación de cuentas en SIAC Usach.</td>
+<td valign="top"><strong>📄 Formularios y datos</strong><br>Extracción con OCR PAF y mantenimiento de aplicaciones FORM.</td>
+</tr>
+</table>
+
+### Catálogo de colaboraciones
 
 | Proyecto | Mi colaboración |
 | --- | --- |
@@ -40,14 +55,42 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 
 **MJ** · Desarrollo y mantenimiento de los repositorios frontend y backend.
 
-## 🛠️ Tecnologías
+## 🧰 Tecnologías
 
-| Área | Herramientas |
-| --- | --- |
-| **Frontend** | TypeScript, JavaScript, Vue.js, Nuxt, React y Vite |
-| **Backend** | Go, Gin, Node.js, NestJS, Java y Python |
-| **Datos y procesamiento** | Oracle, PostgreSQL, PL/SQL y PaddleOCR |
-| **Integración y despliegue** | APIs REST, Keycloak, Docker y Git |
+**Frontend**
+
+<p>
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-605000?style=flat-square&logo=javascript&logoColor=white">
+    <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-167653?style=flat-square&logo=vuedotjs&logoColor=white">
+    <img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-146C52?style=flat-square&logo=nuxt&logoColor=white">
+    <img alt="React" src="https://img.shields.io/badge/React-12607D?style=flat-square&logo=react&logoColor=white">
+    <img alt="Vite" src="https://img.shields.io/badge/Vite-6548BA?style=flat-square&logo=vite&logoColor=white">
+</p>
+
+**Backend y datos**
+
+<p>
+    <img alt="Go" src="https://img.shields.io/badge/Go-00778F?style=flat-square&logo=go&logoColor=white">
+    <img alt="Gin" src="https://img.shields.io/badge/Gin-126781?style=flat-square&logo=gin&logoColor=white">
+    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-356837?style=flat-square&logo=nodedotjs&logoColor=white">
+    <img alt="NestJS" src="https://img.shields.io/badge/NestJS-B91B45?style=flat-square&logo=nestjs&logoColor=white">
+    <img alt="Java" src="https://img.shields.io/badge/Java-925025?style=flat-square&logo=openjdk&logoColor=white">
+    <img alt="Python" src="https://img.shields.io/badge/Python-2C6090?style=flat-square&logo=python&logoColor=white">
+    <img alt="Oracle" src="https://img.shields.io/badge/Oracle-A73636?style=flat-square">
+    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-365F8C?style=flat-square&logo=postgresql&logoColor=white">
+    <img alt="PL/SQL" src="https://img.shields.io/badge/PL%2FSQL-803B51?style=flat-square">
+    <img alt="PaddleOCR" src="https://img.shields.io/badge/PaddleOCR-415593?style=flat-square">
+</p>
+
+**Integración y despliegue**
+
+<p>
+    <img alt="APIs REST" src="https://img.shields.io/badge/APIs%20REST-30465F?style=flat-square">
+    <img alt="Keycloak" src="https://img.shields.io/badge/Keycloak-425777?style=flat-square&logo=keycloak&logoColor=white">
+    <img alt="Docker" src="https://img.shields.io/badge/Docker-146EA6?style=flat-square&logo=docker&logoColor=white">
+    <img alt="Git" src="https://img.shields.io/badge/Git-9A442F?style=flat-square&logo=git&logoColor=white">
+</p>
 
 ## 📈 Actividad en GitHub
 
