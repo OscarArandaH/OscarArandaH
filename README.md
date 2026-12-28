@@ -2,99 +2,55 @@
 
 # ¡Hola, soy Oscar! 👋
 
-Me gusta entender un problema, encontrar una solución simple y convertirla en software útil. He colaborado en plataformas web para procesos universitarios, desde servicios backend hasta interfaces para quienes las usan.
+Desarrollo aplicaciones web y servicios para procesos académicos y administrativos. En la Universidad de Santiago de Chile he colaborado en proyectos de gestión académica, admisión y beneficios, trabajando en interfaces, APIs, integración de datos y documentación.
 
-## En qué trabajo
+## 🏛️ SAI · Gestión académica
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ SAI</h3>
-      <p>Plataformas de gestión y servicios institucionales.</p>
-      <a href="https://github.com/DEIUsach/SAI-gestion-frontend">Frontend</a> · <a href="https://github.com/DEIUsach/SAI-gestion-backend">Backend</a><br>
-      <a href="https://github.com/DEIUsach/SAI-index-frontend">Portal</a> · <a href="https://github.com/DEIUsach/SAI-auth-backend">Autenticación</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📝 FI-Postulación</h3>
-      <p>Herramientas para apoyar procesos de postulación.</p>
-      <a href="https://github.com/DEIUsach/FI-Postulacion-frontend-dei">Frontend</a> · <a href="https://github.com/DEIUsach/FI-Postulacion-backend-dei">Backend</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ SGP</h3>
-      <p>Trabajo en la plataforma y sus servicios.</p>
-      <a href="https://github.com/DEIUsach/SGP-Frontend">Frontend</a> · <a href="https://github.com/DEIUsach/SGP-Backend">Backend</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 GDA</h3>
-      <p>Colaboración en el sistema de admisión.</p>
-      <a href="https://github.com/DEIUsach/gda-admision">Ver repositorio</a>
-    </td>
-  </tr>
-</table>
+He contribuido mediante pull requests a SAI Gestión, al portal y a los servicios de autenticación. Mi trabajo abarca el frontend y el backend de la plataforma.
 
-## Tecnologías que uso
+Junto con Sebastián López completamos la versión 2 del informe del proyecto ministerial **USA 24992** para los objetivos **O3 A1 y O3 A3**. El **Anexo H** reúne **61 capturas documentadas** de SAI Gestión desde el rol Jefe de Carrera.
 
-<p>
-  <strong>Backend</strong><br>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
-<p>
-  <strong>Frontend y datos</strong><br>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/PL%2FSQL-00758F?style=for-the-badge&logo=oracle&logoColor=white" alt="PL/SQL" />
-</p>
+[Gestión frontend](https://github.com/DEIUsach/SAI-gestion-frontend) · [Gestión backend](https://github.com/DEIUsach/SAI-gestion-backend) · [Portal](https://github.com/DEIUsach/SAI-index-frontend) · [Autenticación](https://github.com/DEIUsach/SAI-auth-backend)
 
-## También he colaborado en
+## 🎓 Proyectos universitarios
 
-- [SIAC Usach](https://github.com/regacad/siacusach2), con cambios y pull requests para recuperación de contraseñas, validaciones de registro y correcciones en controladores, DAO y vistas.
-- Una herramienta de extracción y revisión de formularios con PaddleOCR, incluyendo limpieza de resultados, validaciones y ajustes de procesamiento.
+| Proyecto | Mi colaboración |
+| --- | --- |
+| **GDA** | Flujos de admisión, cargas de datos, permisos e inicio de sesión institucional. |
+| **SGR** | Gestión de solicitudes, catálogos, reportería y documentación. |
+| **UDAE** | Migración de módulos de estadística de Ingreso, Titulados y Egresados. |
+| **Becas y Beneficios** | Integración con el inicio de sesión institucional, mantenimiento de servicios Oracle y documentación. |
+| **FI Postulación** | Aplicaciones frontend y backend para procesos de postulación. |
+| **OUT** | Desarrollo y mantenimiento del panel web y los servicios backend. |
+| **CFI** | Reportería, permisos por rol y seguimiento de correos. |
+| **SGP** | Desarrollo de interfaces y servicios, optimización de la carga inicial y mantenimiento del despliegue. |
+| **SGE** | Desarrollo frontend y backend y documentación de entregas. |
+| **STG** | Aplicaciones web, seguimiento de correos, mantenimiento del entorno de ejecución y documentación. |
+| **PIPOL / CLAVE** | Flujos de autenticación y recuperación de sesión, con documentación de su funcionamiento. |
+| **SIAC Usach** | Recuperación de contraseñas, validaciones de registro y correcciones en controladores, acceso a datos y vistas. |
+| **OCR PAF** | Extracción de datos de formularios con Python y PaddleOCR, limpieza de resultados y opciones de exportación. |
+| **EFU** | Mantenimiento de aplicaciones React y NestJS y actualización de guías de despliegue. |
+| **FORM** | Mantenimiento de la aplicación web, la API y el panel administrativo. |
+| **QRA** | Mantenimiento del frontend y el backend, y documentación de validaciones y entregas. |
+| **DEN** | Configuración de entornos de desarrollo para las aplicaciones y documentación del panel. |
+| **TELE** | Configuración local de la aplicación web progresiva y su API. |
+| **TEMP** | Mantenimiento del entorno de ejecución, inicio de sesión institucional y pruebas de arranque. |
 
-<details>
-<summary>Ver los repositorios DEIUsach en los que he colaborado</summary>
+## 💻 Proyecto personal
 
-- [SAI-gestion-frontend](https://github.com/DEIUsach/SAI-gestion-frontend)
-- [SAI-gestion-backend](https://github.com/DEIUsach/SAI-gestion-backend)
-- [SAI-index-frontend](https://github.com/DEIUsach/SAI-index-frontend)
-- [SAI-auth-backend](https://github.com/DEIUsach/SAI-auth-backend)
-- [FI-Postulacion-backend-dei](https://github.com/DEIUsach/FI-Postulacion-backend-dei)
-- [FI-Postulacion-frontend-dei](https://github.com/DEIUsach/FI-Postulacion-frontend-dei)
-- [SGP-Frontend](https://github.com/DEIUsach/SGP-Frontend)
-- [SGP-Backend](https://github.com/DEIUsach/SGP-Backend)
-- [sge-frontend](https://github.com/DEIUsach/sge-frontend)
-- [sge-backend](https://github.com/DEIUsach/sge-backend)
-- [udae-frontend](https://github.com/DEIUsach/udae-frontend)
-- [udae-backend](https://github.com/DEIUsach/udae-backend)
-- [outcoming-ug-backend-dei](https://github.com/DEIUsach/outcoming-ug-backend-dei)
-- [outcoming-ug-panel-dei](https://github.com/DEIUsach/outcoming-ug-panel-dei)
-- [gda-admision](https://github.com/DEIUsach/gda-admision)
-- [becas-beneficios](https://github.com/DEIUsach/becas-beneficios)
+**MJ** · Desarrollo y mantenimiento de los repositorios frontend y backend.
 
-</details>
+## 🛠️ Tecnologías
 
-## Actividad en GitHub
+| Área | Herramientas |
+| --- | --- |
+| **Frontend** | TypeScript, JavaScript, Vue.js, Nuxt, React y Vite |
+| **Backend** | Go, Gin, Node.js, NestJS, Java y Python |
+| **Datos y procesamiento** | Oracle, PostgreSQL, PL/SQL y PaddleOCR |
+| **Integración y despliegue** | APIs REST, Keycloak, Docker y Git |
 
-### Mi racha de contribuciones
+## 📈 Actividad en GitHub
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=OscarArandaH&theme=tokyonight&hide_border=true" alt="Resumen de contribuciones y racha de OscarArandaH" />
+  <img height="165" src="https://streak-stats.demolab.com?user=OscarArandaH&theme=tokyonight&hide_border=true" alt="Racha de contribuciones de OscarArandaH" />
 </p>
-
-### Mi mapa de contribuciones
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OscarArandaH/OscarArandaH/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Animación de serpiente sobre la cuadrícula de contribuciones" src="https://raw.githubusercontent.com/OscarArandaH/OscarArandaH/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
-📫 Puedes encontrarme en [GitHub](https://github.com/OscarArandaH).
