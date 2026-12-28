@@ -94,6 +94,19 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 
 ## 📈 Actividad en GitHub
 
+### Contribuciones recientes
+
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=OscarArandaH&theme=tokyonight&hide_border=true" alt="Racha de contribuciones de OscarArandaH" />
+  <a href="https://github.com/OscarArandaH#contribution-activity">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OscarArandaH&theme=tokyo-night&hide_border=true&amp;custom_title=Contribuciones%20recientes" alt="Gráfico de contribuciones recientes de OscarArandaH">
+  </a>
 </p>
+
+### Lenguajes y racha
+
+<p align="center">
+  <img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OscarArandaH&amp;theme=tokyonight" alt="Lenguajes más usados según el número de repositorios analizados">
+  <img width="58%" src="https://streak-stats.demolab.com?user=OscarArandaH&amp;theme=tokyonight&amp;hide_border=true" alt="Racha de contribuciones de OscarArandaH">
+</p>
+
+<sub>La tarjeta de lenguajes refleja los repositorios analizados por el servicio. La actividad en repositorios privados puede quedar fuera.</sub>
