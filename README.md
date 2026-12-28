@@ -98,15 +98,15 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 
 <p align="center">
   <a href="https://github.com/OscarArandaH#contribution-activity">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OscarArandaH&theme=tokyo-night&hide_border=true&amp;custom_title=Contribuciones%20recientes" alt="Gráfico de contribuciones recientes de OscarArandaH">
+    <img width="100%" src="profile-calendar.svg" alt="Calendario de contribuciones de OscarArandaH durante las últimas 52 semanas de 2026">
   </a>
 </p>
 
 ### Lenguajes y racha
 
 <p align="center">
-  <img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OscarArandaH&amp;theme=tokyonight" alt="Lenguajes más usados según el número de repositorios analizados">
+  <img width="38%" src="profile-languages.svg" alt="Gráfico circular de lenguajes por cantidad de archivos de código">
   <img width="58%" src="https://streak-stats.demolab.com?user=OscarArandaH&amp;theme=tokyonight&amp;hide_border=true" alt="Racha de contribuciones de OscarArandaH">
 </p>
 
-<sub>La tarjeta de lenguajes refleja los repositorios analizados por el servicio. La actividad en repositorios privados puede quedar fuera.</sub>
+<sub>Calendario público de GitHub y distribución por cantidad de archivos de código en repositorios locales revisados. Datos del 28 de diciembre de 2026.</sub>
