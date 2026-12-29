@@ -16,14 +16,20 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 
 ## ✦ Proyectos universitarios
 
+### Colaboraciones destacadas
+
 <table>
 <tr>
-<td width="50%" valign="top"><strong>🎓 Admisión y beneficios</strong><br>GDA, FI Postulación y Becas y Beneficios.</td>
-<td width="50%" valign="top"><strong>📊 Gestión y reportería</strong><br>SGR, SGP, SGE, UDAE y CFI.</td>
+<td width="50%" valign="top"><strong>🏛️ SAI</strong><br>Gestión académica, portal y autenticación.</td>
+<td width="50%" valign="top"><strong>📋 SGR</strong><br>Gestión de solicitudes, catálogos y reportería.</td>
 </tr>
 <tr>
-<td valign="top"><strong>🔑 Identidad y servicios</strong><br>PIPOL / CLAVE y recuperación de cuentas en SIAC Usach.</td>
-<td valign="top"><strong>📄 Formularios y datos</strong><br>Extracción con OCR PAF y mantenimiento de aplicaciones FORM.</td>
+<td valign="top"><strong>✉️ STG</strong><br>Aplicaciones web, seguimiento de correos y documentación.</td>
+<td valign="top"><strong>⚙️ SGP</strong><br>Interfaces, servicios y rendimiento de carga.</td>
+</tr>
+<tr>
+<td valign="top"><strong>🧩 SGE</strong><br>Desarrollo frontend y backend y documentación de entregas.</td>
+<td valign="top"><strong>📊 CFI</strong><br>Reportería, permisos por rol y seguimiento de correos.</td>
 </tr>
 </table>
 
