@@ -55,6 +55,7 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 | **QRA** | Mantenimiento del frontend y el backend, y documentación de validaciones y entregas. |
 | **DEN** | Configuración de entornos de desarrollo para las aplicaciones y documentación del panel. |
 | **TELE** | Configuración local de la aplicación web progresiva y su API. |
+| **VOT** | Colaboración en el frontend, el backend y la documentación del sistema de votaciones. |
 | **TEMP** | Mantenimiento del entorno de ejecución, inicio de sesión institucional y pruebas de arranque. |
 
 ## 💻 Proyecto personal
