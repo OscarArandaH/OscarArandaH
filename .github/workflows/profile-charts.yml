@@ -15,6 +15,9 @@ jobs:
       - name: Regenerate charts
         env:
           PROFILE_LANGUAGE_TOKEN: ${{ secrets.PROFILE_LANGUAGE_TOKEN }}
+          PROFILE_LANGUAGE_TOKEN_PERSONAL: ${{ secrets.PROFILE_LANGUAGE_TOKEN_PERSONAL }}
+          PROFILE_LANGUAGE_TOKEN_OCR: ${{ secrets.PROFILE_LANGUAGE_TOKEN_OCR }}
+          PROFILE_LANGUAGE_TOKEN_SIAC: ${{ secrets.PROFILE_LANGUAGE_TOKEN_SIAC }}
         run: python3 scripts/profile_charts.py
       - name: Publish updated charts
         run: |

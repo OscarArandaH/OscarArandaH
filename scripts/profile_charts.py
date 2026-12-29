@@ -57,20 +57,47 @@ def calendar():
     body += text(749, 184, "Más", 11)
     save("profile-calendar.svg", 800, 200, "Calendario de contribuciones", body)
 
-def languages():
-    token = os.getenv("PROFILE_LANGUAGE_TOKEN", "")
+LANGUAGE_SOURCES = (
+    ("DEIUsach", "PROFILE_LANGUAGE_TOKEN"),
+    (USER, "PROFILE_LANGUAGE_TOKEN_PERSONAL"),
+    ("FelipeGCapot", "PROFILE_LANGUAGE_TOKEN_OCR"),
+    ("regacad", "PROFILE_LANGUAGE_TOKEN_SIAC"),
+)
+
+
+def language_repositories(owner, token):
     api = "https://api.github.com"
-    root = f"{api}/user/repos?affiliation=owner,collaborator,organization_member" if token else f"{api}/users/{USER}/repos?"
-    counts = Counter()
+    if token:
+        endpoint = f"{api}/user/repos?affiliation=owner,collaborator,organization_member"
+    elif owner == USER:
+        endpoint = f"{api}/users/{owner}/repos?type=owner"
+    else:
+        return
+
     page = 1
     while True:
-        batch = json.loads(fetch(f"{root}&per_page=100&page={page}", token))
+        batch = json.loads(fetch(f"{endpoint}&per_page=100&page={page}", token))
         for repo in batch:
-            if not repo["fork"] and not repo["archived"] and repo["language"]:
-                counts[repo["language"]] += 1
+            if repo["owner"]["login"].casefold() == owner.casefold():
+                yield repo
         if len(batch) < 100:
             break
         page += 1
+
+
+def languages():
+    counts = Counter()
+    seen = set()
+    for owner, secret in LANGUAGE_SOURCES:
+        token = os.getenv(secret, "")
+        source_count = 0
+        for repo in language_repositories(owner, token):
+            if repo["id"] in seen or repo["fork"] or repo["archived"] or not repo["language"]:
+                continue
+            seen.add(repo["id"])
+            counts[repo["language"]] += 1
+            source_count += 1
+        print(f"{owner}: {source_count} repositories included")
     if not counts:
         print("No repositories with language data. Keeping the previous language chart.")
         return
