@@ -60,36 +60,36 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 **Frontend**
 
 <p>
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-605000?style=flat-square&logo=javascript&logoColor=white">
-    <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-167653?style=flat-square&logo=vuedotjs&logoColor=white">
-    <img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-146C52?style=flat-square&logo=nuxt&logoColor=white">
-    <img alt="React" src="https://img.shields.io/badge/React-12607D?style=flat-square&logo=react&logoColor=white">
-    <img alt="Vite" src="https://img.shields.io/badge/Vite-6548BA?style=flat-square&logo=vite&logoColor=white">
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3e3d32?style=flat-square&logo=typescript&logoColor=white">
+    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-3e3d32?style=flat-square&logo=javascript&logoColor=white">
+    <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-3e3d32?style=flat-square&logo=vuedotjs&logoColor=white">
+    <img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-3e3d32?style=flat-square&logo=nuxt&logoColor=white">
+    <img alt="React" src="https://img.shields.io/badge/React-3e3d32?style=flat-square&logo=react&logoColor=white">
+    <img alt="Vite" src="https://img.shields.io/badge/Vite-3e3d32?style=flat-square&logo=vite&logoColor=white">
 </p>
 
 **Backend y datos**
 
 <p>
-    <img alt="Go" src="https://img.shields.io/badge/Go-00778F?style=flat-square&logo=go&logoColor=white">
-    <img alt="Gin" src="https://img.shields.io/badge/Gin-126781?style=flat-square&logo=gin&logoColor=white">
-    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-356837?style=flat-square&logo=nodedotjs&logoColor=white">
-    <img alt="NestJS" src="https://img.shields.io/badge/NestJS-B91B45?style=flat-square&logo=nestjs&logoColor=white">
-    <img alt="Java" src="https://img.shields.io/badge/Java-925025?style=flat-square&logo=openjdk&logoColor=white">
-    <img alt="Python" src="https://img.shields.io/badge/Python-2C6090?style=flat-square&logo=python&logoColor=white">
-    <img alt="Oracle" src="https://img.shields.io/badge/Oracle-A73636?style=flat-square">
-    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-365F8C?style=flat-square&logo=postgresql&logoColor=white">
-    <img alt="PL/SQL" src="https://img.shields.io/badge/PL%2FSQL-803B51?style=flat-square">
-    <img alt="PaddleOCR" src="https://img.shields.io/badge/PaddleOCR-415593?style=flat-square">
+    <img alt="Go" src="https://img.shields.io/badge/Go-3e3d32?style=flat-square&logo=go&logoColor=white">
+    <img alt="Gin" src="https://img.shields.io/badge/Gin-3e3d32?style=flat-square&logo=gin&logoColor=white">
+    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-3e3d32?style=flat-square&logo=nodedotjs&logoColor=white">
+    <img alt="NestJS" src="https://img.shields.io/badge/NestJS-3e3d32?style=flat-square&logo=nestjs&logoColor=white">
+    <img alt="Java" src="https://img.shields.io/badge/Java-3e3d32?style=flat-square&logo=openjdk&logoColor=white">
+    <img alt="Python" src="https://img.shields.io/badge/Python-3e3d32?style=flat-square&logo=python&logoColor=white">
+    <img alt="Oracle" src="https://img.shields.io/badge/Oracle-3e3d32?style=flat-square">
+    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-3e3d32?style=flat-square&logo=postgresql&logoColor=white">
+    <img alt="PL/SQL" src="https://img.shields.io/badge/PL%2FSQL-3e3d32?style=flat-square">
+    <img alt="PaddleOCR" src="https://img.shields.io/badge/PaddleOCR-3e3d32?style=flat-square">
 </p>
 
 **Integración y despliegue**
 
 <p>
-    <img alt="APIs REST" src="https://img.shields.io/badge/APIs%20REST-30465F?style=flat-square">
-    <img alt="Keycloak" src="https://img.shields.io/badge/Keycloak-425777?style=flat-square&logo=keycloak&logoColor=white">
-    <img alt="Docker" src="https://img.shields.io/badge/Docker-146EA6?style=flat-square&logo=docker&logoColor=white">
-    <img alt="Git" src="https://img.shields.io/badge/Git-9A442F?style=flat-square&logo=git&logoColor=white">
+    <img alt="APIs REST" src="https://img.shields.io/badge/APIs%20REST-3e3d32?style=flat-square">
+    <img alt="Keycloak" src="https://img.shields.io/badge/Keycloak-3e3d32?style=flat-square&logo=keycloak&logoColor=white">
+    <img alt="Docker" src="https://img.shields.io/badge/Docker-3e3d32?style=flat-square&logo=docker&logoColor=white">
+    <img alt="Git" src="https://img.shields.io/badge/Git-3e3d32?style=flat-square&logo=git&logoColor=white">
 </p>
 
 ## 📈 Actividad en GitHub
@@ -98,15 +98,15 @@ Junto con Sebastián López completamos la versión 2 del informe del proyecto m
 
 <p align="center">
   <a href="https://github.com/OscarArandaH#contribution-activity">
-    <img width="100%" src="profile-calendar.svg" alt="Calendario de contribuciones de OscarArandaH durante las últimas 52 semanas de 2026">
+    <img width="100%" src="profile-calendar.svg" alt="Calendario de contribuciones de OscarArandaH durante las últimas 52 semanas">
   </a>
 </p>
 
 ### Lenguajes y racha
 
 <p align="center">
-  <img width="38%" src="profile-languages.svg" alt="Gráfico circular de lenguajes por cantidad de archivos de código">
-  <img width="58%" src="https://streak-stats.demolab.com?user=OscarArandaH&amp;theme=tokyonight&amp;hide_border=true" alt="Racha de contribuciones de OscarArandaH">
+  <img width="38%" src="profile-languages.svg" alt="Gráfico circular de distribución de lenguajes">
+  <img width="58%" src="https://streak-stats.demolab.com?user=OscarArandaH&amp;theme=monokai&amp;hide_border=true" alt="Racha de contribuciones de OscarArandaH">
 </p>
 
-<sub>Calendario público de GitHub y distribución por cantidad de archivos de código en repositorios locales revisados. Datos del 28 de diciembre de 2026.</sub>
+<sub>El calendario se actualiza a diario. Los lenguajes se actualizan cuando GitHub devuelve repositorios con datos de lenguaje. La muestra inicial corresponde a los archivos de código de los repositorios locales revisados.</sub>

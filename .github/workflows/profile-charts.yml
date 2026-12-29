@@ -1,0 +1,27 @@
+name: Refresh profile charts
+on:
+  schedule:
+    - cron: '23 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-charts
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate charts
+        env:
+          PROFILE_LANGUAGE_TOKEN: ${{ secrets.PROFILE_LANGUAGE_TOKEN }}
+        run: python3 scripts/profile_charts.py
+      - name: Publish updated charts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-calendar.svg profile-languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile charts"
+            git push
+          fi
