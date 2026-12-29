@@ -10,8 +10,6 @@ Desarrollo aplicaciones web y servicios para procesos académicos y administrati
 
 He contribuido mediante pull requests a SAI Gestión, al portal y a los servicios de autenticación. Mi trabajo abarca el frontend y el backend de la plataforma.
 
-Junto con Sebastián López completamos la versión 2 del informe del proyecto ministerial **USA 24992** para los objetivos **O3 A1 y O3 A3**. El **Anexo H** reúne **61 capturas documentadas** de SAI Gestión desde el rol Jefe de Carrera.
-
 [Gestión frontend](https://github.com/DEIUsach/SAI-gestion-frontend) · [Gestión backend](https://github.com/DEIUsach/SAI-gestion-backend) · [Portal](https://github.com/DEIUsach/SAI-index-frontend) · [Autenticación](https://github.com/DEIUsach/SAI-auth-backend)
 
 ## ✦ Proyectos universitarios
